@@ -1,0 +1,1 @@
+Here is a contact form template that you can use for your websites! It utilized two Email.js templates: one to send the user who filled out your contact form a message saying that you've received it, and another to send you a message containing all of the information provided by the sender!
